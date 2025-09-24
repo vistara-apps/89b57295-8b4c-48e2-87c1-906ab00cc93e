@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "SkillSwap Micro",
+    "subtitle": "Built with Zara",
+    "description": "SkillSwap Micro is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://89b572958b4c48e287c1906ab00cc93e-9o88.vercel.app",
+    "splashImageUrl": "https://89b572958b4c48e287c1906ab00cc93e-9o88.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://89b572958b4c48e287c1906ab00cc93e-9o88.vercel.app/image.png",
+    "tagline": "SkillSwap Micro",
+    "screenshotUrls": [
+      "https://89b572958b4c48e287c1906ab00cc93e-9o88.vercel.app/screenshot.png",
+      "https://89b572958b4c48e287c1906ab00cc93e-9o88.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://89b572958b4c48e287c1906ab00cc93e-9o88.vercel.app/api/webhook"
+  }
+}
