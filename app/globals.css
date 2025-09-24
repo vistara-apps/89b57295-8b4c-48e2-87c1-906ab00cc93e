@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Professional Education Theme - Dark Navy with Gold Accents */
+  --color-bg: #0f1419;
+  --color-fg: #e8eaed;
+  --color-accent: #ffd700;
+  --color-primary: #1e40af;
+  --color-surface: #1a1f2e;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #9ca3af;
+}
+
+[data-theme="celo"] {
+  --color-bg: #000000;
+  --color-fg: #ffffff;
+  --color-accent: #fbcc5c;
+  --color-primary: #35d07f;
+  --color-surface: #1a1a1a;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #cccccc;
+}
+
+[data-theme="solana"] {
+  --color-bg: #1a0d2e;
+  --color-fg: #ffffff;
+  --color-accent: #dc1fff;
+  --color-primary: #9945ff;
+  --color-surface: #2a1f3d;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #c4b5fd;
+}
+
+[data-theme="base"] {
+  --color-bg: #0052ff;
+  --color-fg: #ffffff;
+  --color-accent: #0052ff;
+  --color-primary: #0052ff;
+  --color-surface: #1e3a8a;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #dbeafe;
+}
+
+[data-theme="coinbase"] {
+  --color-bg: #0d1421;
+  --color-fg: #ffffff;
+  --color-accent: #0052ff;
+  --color-primary: #0052ff;
+  --color-surface: #1e293b;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #94a3b8;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface bg-opacity-80 backdrop-blur-sm border border-white border-opacity-10 rounded-lg shadow-card;
+  }
+  
+  .btn-primary {
+    @apply bg-accent text-bg px-6 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-fg px-6 py-3 rounded-lg font-medium hover:bg-opacity-80 transition-all duration-200 border border-white border-opacity-20;
+  }
+  
+  .video-container {
+    @apply relative w-full aspect-video bg-surface rounded-lg overflow-hidden;
+  }
+  
+  .timer-display {
+    @apply text-4xl font-bold text-accent text-center mb-4;
+  }
+  
+  .session-controls {
+    @apply flex items-center justify-center gap-4 mb-6;
+  }
+  
+  .control-btn {
+    @apply w-12 h-12 rounded-full flex items-center justify-center transition-all duration-200;
+  }
+  
+  .control-btn.mute {
+    @apply bg-gray-600 hover:bg-gray-500 text-white;
+  }
+  
+  .control-btn.camera {
+    @apply bg-gray-600 hover:bg-gray-500 text-white;
+  }
+  
+  .control-btn.end {
+    @apply bg-red-600 hover:bg-red-500 text-white;
+  }
+  
+  .action-buttons {
+    @apply flex gap-4 justify-center;
+  }
+}
